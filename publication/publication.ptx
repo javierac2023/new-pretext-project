@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+                                  
+
+<publication>
+  <common>
+
+  </common>
+
+
+  <source>
+
+    <directories external="../source/assets" generated="../../generated-assets" />
+    
+
+
+  </source>
+
+  <numbering>
+
+  </numbering>
+
+                
+  <latex>
+
+  </latex>
+
+  <html>
+    <css>
+    <file>custom.css</file>
+    </css>
+
+    <mathjax extra-packages="colonequals"/>
+   
+  </html>
+
+  <epub>
+
+  </epub>
+
+
+
+</publication>

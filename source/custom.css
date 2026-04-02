@@ -1,0 +1,31 @@
+/* 🔥 Expandir ancho real del contenido */
+.ptx-page,
+.ptx-content,
+main {
+  max-width: 100% !important;
+  width: 100% !important;
+}
+
+/* 🔥 Quitar márgenes laterales */
+.ptx-page {
+  padding-left: 2% !important;
+  padding-right: 2% !important;
+}
+
+/* 🔥 Justificar texto correctamente */
+.ptx-content p,
+.ptx-content .para {
+  text-align: justify !important;
+}
+
+/* 🔥 Opcional: mejorar legibilidad */
+.ptx-content {
+  font-size: 1.05em;
+}
+
+/* 🔥 Imágenes (por si acaso) */
+.ptx-content img {
+  width: 30% !important;
+  display: block;
+  margin: auto;
+}

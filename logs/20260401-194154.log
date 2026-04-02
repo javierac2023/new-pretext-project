@@ -1,0 +1,16 @@
+INFO    : Building target web
+INFO    : XSL conversion of D:\DOCUMENTOS\new-pretext-project\source\main.ptx by C:\Users\Javier\.ptx\2.38.0\core\xsl\utilities\pretext-enhanced-source.xsl
+INFO    : messages from the log for XSL processing:
+INFO    : * Start tag expected, '<' not found
+ERROR   : processing with C:\Users\Javier\.ptx\2.38.0\core\xsl\utilities\pretext-enhanced-source.xsl has failed
+
+ERROR   : Error assembling source file: Cannot resolve URI D:/DOCUMENTOS/new-pretext-project/publication/publication.ptx
+CRITICAL: XML syntax for source file is invalid
+INFO    : ------------------------
+CRITICAL: Failed to build without errors.  Exiting...
+INFO    : 
+----------------------------------------------------
+INFO    : While running pretext, the following errors occurred:
+
+INFO    : (see log messages above or in the 'logs' folder for more information)
+INFO    : ----------------------------------------------------
