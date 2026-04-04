@@ -4,38 +4,40 @@
 
 <publication>
   <common>
-
   </common>
 
 
   <source>
-
     <directories external="../source/assets" generated="../../generated-assets" />
-    
-
-
   </source>
 
   <numbering>
-
   </numbering>
 
                 
   <latex>
-
   </latex>
 
-  <html>
-    <css>
+<html>
+  <css>
     <file>custom.css</file>
-    </css>
-
-    <mathjax extra-packages="colonequals"/>
-   
-  </html>
-
+  </css>
+  <mathjax>
+    <tex-macros>
+      <!-- Operadores básicos -->
+      <macro name="coloneqq" value=":="/>
+      
+      <!-- Tus operadores matemáticos -->
+      <macro name="en" value="\operatorname{en}"/>
+      <macro name="stn" value="\operatorname{stn}"/>
+      <macro name="st" value="\operatorname{st}"/>
+      <macro name="Supp" value="\operatorname{Supp}"/>
+      <macro name="Pred" value="\operatorname{Pred}"/>
+      <macro name="gr" value="\operatorname{gr}"/>
+    </tex-macros>
+  </mathjax>
+</html>
   <epub>
-
   </epub>
 
 

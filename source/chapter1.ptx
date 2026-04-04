@@ -1,22 +1,22 @@
 <chapter xml:id="chapter-1">
-  <title>Basic Geometry in <m>\mathbb{N}_0 \times \mathbb{N}_0</m></title>
+  <title>Basic geometry in <m>\mathbb{N}_0 \times \mathbb{N}_0</m></title>
   <introduction>
     <p>
       In this chapter we first give a detailed description of the geometry of the support of polynomials
       in <m>K[x,y]</m> and the relation with the plane Jacobian conjecture. 
       Then we introduce our main tools: directions and leading terms <m>\ell_{\rho\sigma}(P)</m> 
-      corresponding to these directions (see <xref ref="defino1"/>), 
+      corresponding to these directions (see <xref ref="defino1_1"/>), 
       the transformation of the shape of the support by certain automorphisms of <m>K[x,y]</m>, and the very important element <m>F</m>. 
       The main result of this chapter is that if the Jacobian conjecture is false, then <m>B \ge 9</m>, 
       where <m>B := \min\bigl(\gcd(\deg(P),\deg(Q))\bigr)</m>, and <m>(P,Q)</m> runs on the counterexamples. 
       This result was already proven by Nagata in <cite>Nagata</cite>. In order to prove <m>B \ge 9</m>, we consider
       a counterexample <m>(P,Q)</m> such that <m>B = \gcd(\deg(P),\deg(Q))</m>. We transform this counterexample into 
-      a standard <m>(m,n)</m>-pair in <m>K[x,y]</m> (see <xref ref="defino2"/>). For the transformed pair there exist 
-      <m>(\rho,\sigma)</m>-homogeneous elements (see <xref ref="defino3"/>) <m>R</m> and <m>F</m> 
-      satisfying very strong conditions (see <xref ref="defino4"/>). The supports of <m>R</m> and <m>F</m> 
-      satisfying these conditions, with minimum <m>\deg(R)</m>, are shown in <xref ref="1-img1"/>.
+      a standard <m>(m,n)</m>-pair in <m>K[x,y]</m> (see <xref ref="defino1_2"/>). For the transformed pair there exist 
+      <m>(\rho,\sigma)</m>-homogeneous elements (see <xref ref="defino1_3"/>) <m>R</m> and <m>F</m> 
+      satisfying very strong conditions (see <xref ref="defino1_4"/>). The supports of <m>R</m> and <m>F</m> 
+      satisfying these conditions, with minimum <m>\deg(R)</m>, are shown in <xref ref="img1-1"/>.
     </p> 
-      <figure xml:id="1-img1">
+      <figure xml:id="img1-1">
         <image width="30%" source="img/img1.png"/>
         <caption>Minimal possible support of F and R</caption>
       </figure>
@@ -27,43 +27,32 @@
       of <m>\mathbb{N}_0 \times \mathbb{N}_0</m>—through basic geometric operations on the plane.
       The shaping of the support depends on the multiplicity of the linear factors in the polynomials <m>\ell_{\rho\sigma}(P)</m>, 
       which are strongly conditioned by the multiplicity of these linear factors in the <m>(\rho,\sigma)</m>-homogeneous polynomial 
-      <m>F</m> (see <xref ref="defino4"/>).
+      <m>F</m> (see <xref ref="defino1_5"/>).
       This underlines the importance of the element <m>F</m>, which is the crucial new tool of our whole approach.
     </p>
  </introduction>
 
   <!-- ===================== -->
-  <!-- SECTION 1.1 -->
+  <!-- SECTION 1.1 -->     \operatorname{Supp}(P) := \{(i,j) : a_{ij} \neq 0\}
   <!-- ===================== -->
 
   <section xml:id="sec-1-1">
     <title>Polynomials in two variables and their support</title>
-
-    <p>
-      Polynomials in two variables over a field <m>K</m> are expressions of the form
-    </p>
-
+    <p>Polynomials in two variables over a field <m>K</m> are expressions of the form</p>
     <me>
       P(x,y) = \sum_{i,j \in \mathbb{N}_0} a_{ij} x^i y^j
     </me>
-
-    <p>
-      For example:
-    </p>
-
+    <p>For example:</p>
     <me>
       P = 3x^3 + 2x^2 + 4xy + 7y^2 + 2y - 8
     </me>
-
-    <p>
-      The <term>support</term> of a polynomial is defined as:
-    </p>
+    <p> The <term>support</term> of a polynomial is defined as: </p>
 
     <me>
-      \operatorname{Supp}(P) := \{(i,j) : a_{ij} \neq 0\}
+      \Supp (P) := \{(i,j) : a_{ij} \neq 0\}
     </me>
 
-    <figure xml:id="fig-1-2">
+    <figure xml:id="img1-2">
       <image width="30%" source="img/img2.png"/>   //width="400px"   height="300px"
       <caption>Support of P</caption>
     </figure>
@@ -101,11 +90,6 @@
 
 
 
-
-
-
-
-
   <!-- ===================== -->
   <!-- SECTION 1.2 -->
   <!-- ===================== -->
@@ -131,24 +115,24 @@
   <section xml:id="sec-1-4">
     <title>Directions, leading terms, starting points and end points</title>
     
-    <definition xml:id="defino1">
+    <definition xml:id="defino1_1">
       <title>Valuaciones para polinomios</title>
       <p>...</p>
     </definition>
 
-    <definition xml:id="defino2">
+    <definition xml:id="defino1_2">
       <title>Valuaciones para polinomios</title>
       <p>...</p>
     </definition>
-    <definition xml:id="defino3">
+    <definition xml:id="defino1_3">
       <title>Valuaciones para polinomios</title>
       <p>...</p>
     </definition>
-    <definition xml:id="defino4">
+    <definition xml:id="defino1_4">
       <title>Valuaciones para polinomios</title>
       <p>...</p>
     </definition>
-    <definition xml:id="defino5">
+    <definition xml:id="defino1_5">
       <title>Valuaciones para polinomios</title>
       <p>...</p>
     </definition>

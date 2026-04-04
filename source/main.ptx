@@ -5,6 +5,8 @@
     <title>The plane Jacobian Conjecture from a geometric viewpoint</title>
 
     <xi:include href="chapter1.ptx"/>
+    <xi:include href="chapter2.ptx"/>
+    <xi:include href="chapter3.ptx"/>
 
   </book>
 </pretext>
