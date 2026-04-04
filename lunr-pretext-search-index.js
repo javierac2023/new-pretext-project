@@ -19,9 +19,9 @@ var ptx_lunr_docs = [
   "body": "support "
 },
 {
-  "id": "fig-1-2",
+  "id": "img1-2",
   "level": "2",
-  "url": "sec-1-1.html#fig-1-2",
+  "url": "sec-1-1.html#img1-2",
   "type": "Figure",
   "number": "1.1.1",
   "title": "",
@@ -64,49 +64,166 @@ var ptx_lunr_docs = [
   "body": " Directions, leading terms, starting points and end points   Valuaciones para polinomios  ...    Valuaciones para polinomios  ...    Valuaciones para polinomios  ...    Valuaciones para polinomios  ...    Valuaciones para polinomios  ...   "
 },
 {
-  "id": "defino1",
+  "id": "defino1_1",
   "level": "2",
-  "url": "sec-1-4.html#defino1",
+  "url": "sec-1-4.html#defino1_1",
   "type": "Definition",
   "number": "1.4.1",
   "title": "Valuaciones para polinomios.",
   "body": " Valuaciones para polinomios  ...  "
 },
 {
-  "id": "defino2",
+  "id": "defino1_2",
   "level": "2",
-  "url": "sec-1-4.html#defino2",
+  "url": "sec-1-4.html#defino1_2",
   "type": "Definition",
   "number": "1.4.2",
   "title": "Valuaciones para polinomios.",
   "body": " Valuaciones para polinomios  ...  "
 },
 {
-  "id": "defino3",
+  "id": "defino1_3",
   "level": "2",
-  "url": "sec-1-4.html#defino3",
+  "url": "sec-1-4.html#defino1_3",
   "type": "Definition",
   "number": "1.4.3",
   "title": "Valuaciones para polinomios.",
   "body": " Valuaciones para polinomios  ...  "
 },
 {
-  "id": "defino4",
+  "id": "defino1_4",
   "level": "2",
-  "url": "sec-1-4.html#defino4",
+  "url": "sec-1-4.html#defino1_4",
   "type": "Definition",
   "number": "1.4.4",
   "title": "Valuaciones para polinomios.",
   "body": " Valuaciones para polinomios  ...  "
 },
 {
-  "id": "defino5",
+  "id": "defino1_5",
   "level": "2",
-  "url": "sec-1-4.html#defino5",
+  "url": "sec-1-4.html#defino1_5",
   "type": "Definition",
   "number": "1.4.5",
   "title": "Valuaciones para polinomios.",
   "body": " Valuaciones para polinomios  ...  "
+},
+{
+  "id": "sec-2-1",
+  "level": "1",
+  "url": "sec-2-1.html",
+  "type": "Section",
+  "number": "2.1",
+  "title": "Jacobian pairs in <span class=\"process-math\">\\(L(\\ell)\\)<\/span>",
+  "body": " Jacobian pairs in  Polynomials in two variables over a field are expressions of the form   "
+},
+{
+  "id": "sec-2-2",
+  "level": "1",
+  "url": "sec-2-2.html",
+  "type": "Section",
+  "number": "2.2",
+  "title": "Directions, leading terms, starting points and end points in <span class=\"process-math\">\\(L(\\ell)\\)<\/span>",
+  "body": " Directions, leading terms, starting points and end points in  Content...  "
+},
+{
+  "id": "sec-2-3",
+  "level": "1",
+  "url": "sec-2-3.html",
+  "type": "Section",
+  "number": "2.3",
+  "title": "The element F in <span class=\"process-math\">\\(L(\\ell)\\)<\/span>",
+  "body": " The element F in  Content...  "
+},
+{
+  "id": "sec-2-4",
+  "level": "1",
+  "url": "sec-2-4.html",
+  "type": "Section",
+  "number": "2.4",
+  "title": "Order on directions and shaping the support in <span class=\"process-math\">\\(L(\\ell)\\)<\/span>",
+  "body": " Order on directions and shaping the support in   Valuaciones para polinomios  ...    Valuaciones para polinomios  ...    Valuaciones para polinomios  ...    Valuaciones para polinomios  ...    Valuaciones para polinomios  ...   "
+},
+{
+  "id": "defino2-1",
+  "level": "2",
+  "url": "sec-2-4.html#defino2-1",
+  "type": "Definition",
+  "number": "2.4.1",
+  "title": "Valuaciones para polinomios.",
+  "body": " Valuaciones para polinomios  ...  "
+},
+{
+  "id": "defino2-2",
+  "level": "2",
+  "url": "sec-2-4.html#defino2-2",
+  "type": "Definition",
+  "number": "2.4.2",
+  "title": "Valuaciones para polinomios.",
+  "body": " Valuaciones para polinomios  ...  "
+},
+{
+  "id": "defino2-3",
+  "level": "2",
+  "url": "sec-2-4.html#defino2-3",
+  "type": "Definition",
+  "number": "2.4.3",
+  "title": "Valuaciones para polinomios.",
+  "body": " Valuaciones para polinomios  ...  "
+},
+{
+  "id": "defino2-4",
+  "level": "2",
+  "url": "sec-2-4.html#defino2-4",
+  "type": "Definition",
+  "number": "2.4.4",
+  "title": "Valuaciones para polinomios.",
+  "body": " Valuaciones para polinomios  ...  "
+},
+{
+  "id": "defino2-5",
+  "level": "2",
+  "url": "sec-2-4.html#defino2-5",
+  "type": "Definition",
+  "number": "2.4.5",
+  "title": "Valuaciones para polinomios.",
+  "body": " Valuaciones para polinomios  ...  "
+},
+{
+  "id": "sec-2-5",
+  "level": "1",
+  "url": "sec-2-5.html",
+  "type": "Section",
+  "number": "2.5",
+  "title": "Regular corners of (m,n)-pairs in <span class=\"process-math\">\\(L(\\ell)\\)<\/span>",
+  "body": " Regular corners of (m,n)-pairs in  Content...  "
+},
+{
+  "id": "sec-2-6",
+  "level": "1",
+  "url": "sec-2-6.html",
+  "type": "Section",
+  "number": "2.6",
+  "title": "Complete chains of regular corners",
+  "body": " Complete chains of regular corners  Content...  "
+},
+{
+  "id": "sec-2-7",
+  "level": "1",
+  "url": "sec-2-7.html",
+  "type": "Section",
+  "number": "2.7",
+  "title": "Lower bounds for <span class=\"process-math\">\\(\\gcd(\\deg(P),\\deg(Q))\\)<\/span>",
+  "body": " Lower bounds for  Content...  "
+},
+{
+  "id": "chapter-3",
+  "level": "1",
+  "url": "chapter-3.html",
+  "type": "Chapter",
+  "number": "3",
+  "title": "Additional conditions for the shape",
+  "body": " Additional conditions for the shape  "
 }
 ]
 
