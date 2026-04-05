@@ -49,7 +49,7 @@
     <p> The <term>support</term> of a polynomial is defined as: </p>
 
     <me>
-      \Supp (P) := \{(i,j) : a_{ij} \neq 0\}
+      \operatorname{Supp} (P) := \{(i,j) : a_{ij} \neq 0\}
     </me>
 
     <figure xml:id="img1-2">
