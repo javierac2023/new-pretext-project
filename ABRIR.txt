@@ -25,3 +25,9 @@ o directo
 
 pretext build web --clean
 pretext view web
+
+para actualziar web 
+git pull origin main --rebase
+git add .
+git commit -m "actualicé capítulo 1"
+git push
